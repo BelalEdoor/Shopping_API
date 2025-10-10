@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "module": "CommonJS",
+    "target": "ES2020",
+    "outDir": "spec_dist",
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  }
+}
